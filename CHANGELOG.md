@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+- Document the `glue` prop in the README
+
 ## [2.2.4] - 2026-08-20
 
 ### Changed
