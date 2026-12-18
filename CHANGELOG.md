@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+- Document the `glue` prop in the README
+- Update development dependencies: `react` and `react-dom` 16 to 19, babel 7 and `babel-loader` 8 to their newest versions
+
 ## [2.2.4] - 2026-08-20
 
 ### Changed

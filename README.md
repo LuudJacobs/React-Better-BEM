@@ -76,6 +76,12 @@ _boolean_ If `true` only classnames defined in the classname map passed to the s
 
 default: `true`
 
+#### glue
+
+_object_ Strings used to join classnames. Keys: `el` for elements, `mod` for modifiers and `prop` for key-value modifiers. Keys left out fall back to `__`, `--` and `-`. See [Custom glue strings](#custom-glue-strings).
+
+default: `{}`
+
 ### Children Props
 
 The `<Bem/>` component walks over its children and looks for the following props to generate a className prop.
@@ -182,6 +188,24 @@ const BemComponent = () => (
   </p>
 </div>
 ```
+
+### Custom glue strings
+
+```javascript
+const CustomGlue = () => (
+  <Bem block="card" glue={{ el: '_', mod: '-', prop: '--' }}>
+    <h2 el="title" mod={['large', { color: 'blue' }]}>Title</h2>
+  </Bem>
+);
+```
+
+**Output:**
+
+```html
+<h2 class="card_title card_title-large card_title-color--blue">Title</h2>
+```
+
+With the default glue this would be `card__title card__title--large card__title--color-blue`.
 
 ## Links
 
